@@ -1,1 +1,176 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DERIV AI PRO</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #080d19;
+  color: white;
+}
+
+header {
+  padding: 22px;
+  background: #111a2c;
+  border-bottom: 1px solid #263957;
+}
+
+header h1 {
+  color: #38a5ff;
+  margin: 0;
+}
+
+header p {
+  color: #aabbd1;
+}
+
+.container {
+  padding: 18px;
+  max-width: 900px;
+  margin: auto;
+}
+
+.card {
+  background: #121d30;
+  border: 1px solid #263957;
+  border-radius: 12px;
+  padding: 18px;
+  margin-bottom: 16px;
+}
+
+.card h3 {
+  color: #45a9ff;
+}
+
+select, button {
+  padding: 13px;
+  border-radius: 7px;
+  border: none;
+  width: 100%;
+  margin-top: 10px;
+}
+
+select {
+  background: #202e46;
+  color: white;
+}
+
+button {
+  background: #167cf5;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.result {
+  font-size: 20px;
+  font-weight: bold;
+  color: #a78bfa;
+}
+
+footer {
+  text-align: center;
+  padding: 25px;
+  color: #8193aa;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>🤖 DERIV AI PRO</h1>
+  <p>Intelligent Market Learning Dashboard</p>
+</header>
+
+<div class="container">
+
+  <div class="card">
+    <h3>Market Explorer</h3>
+    <p>Select a market to explore:</p>
+
+    <select id="market">
+      <option>Volatility Indices</option>
+      <option>Boom & Crash</option>
+      <option>Forex</option>
+      <option>Other Markets</option>
+    </select>
+  </div>
+
+  <div class="card">
+    <h3>Market Education</h3>
+    <p>Learn about important market concepts.</p>
+
+    <select id="topic">
+      <option value="trend">Market Trends</option>
+      <option value="support">Support and Resistance</option>
+      <option value="candles">Candlestick Patterns</option>
+      <option value="risk">Risk Management</option>
+    </select>
+
+    <button onclick="learn()">Explore Topic</button>
+
+    <p id="lesson" class="result">
+      Select a topic to begin learning.
+    </p>
+  </div>
+
+  <div class="card">
+    <h3>Market Analysis Guide</h3>
+    <p>
+      Understand market movements using historical
+      information and educational examples.
+    </p>
+
+    <ul>
+      <li>Understand market direction.</li>
+      <li>Study price movements.</li>
+      <li>Learn technical indicators.</li>
+      <li>Understand trading risks.</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h3>About DERIV AI PRO</h3>
+    <p>
+      A financial education project designed to
+      help users understand financial markets
+      and technical analysis.
+    </p>
+    <p>Version 1.0</p>
+  </div>
+
+</div>
+
+<footer>
+  DERIV AI PRO © 2026
+  <br>Educational purposes only.
+</footer>
+
+<script>
+function learn() {
+  const topic = document.getElementById("topic").value;
+
+  const lessons = {
+    trend: "A trend describes the general direction of market prices.",
+    support: "Support and resistance are price areas where buying or selling interest may appear.",
+    candles: "Candlestick charts display price movements over a selected period.",
+    risk: "Risk management helps people understand and limit potential financial losses."
+  };
+
+  document.getElementById("lesson").textContent =
+    lessons[topic];
+}
+</script>
+
+</body>
+</html>
